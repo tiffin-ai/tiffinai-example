@@ -1,10 +1,9 @@
-from datetime import datetime
-
+from app import clock
 from app.billing.invoices import Invoice
 
 
 def is_overdue(invoice: Invoice) -> bool:
-    return datetime.utcnow() > invoice.due_at
+    return clock.now() > invoice.due_at
 
 
 def reminder_text(invoice: Invoice) -> str:
