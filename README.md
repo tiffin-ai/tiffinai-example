@@ -6,6 +6,10 @@ Its history shows a review comment that kept coming back: *use `clock.now()`, no
 `datetime.now()`*. The last commit turns that comment into a rule in
 `.context/rules/use-clock.md`, checked locally and on every pull request.
 
+**See it on a pull request:** [#1 Add refunds](https://github.com/tiffin-ai/tiffinai-example/pull/1)
+repeats the mistake on purpose. Its **Project rules** check fails, with the
+message on the exact line under *Files changed*. It stays open as a demo.
+
 ## Try it
 
 ```bash
