@@ -11,7 +11,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: tiffin-ai/tiffinai@v0.5.0
+      - uses: tiffin-ai/tiffinai@v0.7.0
         with:
           # Pull requests that touch no file a rule is about (README edits)
           # would otherwise fail with "nothing was checked".
