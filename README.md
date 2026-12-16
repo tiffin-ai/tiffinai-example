@@ -64,14 +64,14 @@ Set-Content app/billing/refunds.py "from datetime import datetime`n`n`ndef refun
 tiffinai check
 ```
 
-`check` compares your branch with `main`, and finds two problems:
+`check` looks at what you added since your last commit, and finds two problems:
 
 ```text
   app/billing/refunds.py:4: [billing-function-needs-test] New billing function? Add a test for it in tests/.
   app/billing/refunds.py:5: [use-clock] Use clock.now() from app/clock.py.
 Why [billing-function-needs-test]: Billing code decides what customers pay. Reviewers kept asking for a test with each new billing function.
 Why [use-clock]: datetime.now() and utcnow() have no timezone, and tests can't freeze them. Reviewers kept asking for this.
-2 problems to fix. Checked the new lines of 1 file compared with main, with 2 rules from this folder.
+2 problems to fix. Checked the new lines of 1 file compared with your last commit, with 2 rules from this folder.
 ```
 
 The first is a line rule: that line is the problem. The second is a
@@ -97,7 +97,7 @@ tiffinai check
 ```
 
 ```text
-No new problems. Checked the new lines of 2 files compared with main, with 2 rules from this folder.
+No new problems. Checked the new lines of 2 files compared with your last commit, with 2 rules from this folder.
 ```
 
 On a pull request, the same check runs in
