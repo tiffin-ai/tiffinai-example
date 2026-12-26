@@ -11,4 +11,4 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: tiffin-ai/tiffinai@v0.8.0
+      - uses: tiffin-ai/tiffinai@v0.15.1

@@ -10,7 +10,7 @@ request adds a public billing function.
 
 **See it on a pull request:** [#1 Add refunds](https://github.com/tiffin-ai/tiffinai-example/pull/1)
 repeats the clock mistake on purpose. Its **Project rules** check fails, with the
-message on the exact line under *Files changed*. It stays open as a demo.
+message on the exact line under *Files changed*. It is closed, and still shows the failed check and its note.
 
 ## Try it in five minutes
 
